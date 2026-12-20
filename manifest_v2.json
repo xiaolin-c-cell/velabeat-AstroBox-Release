@@ -3,7 +3,7 @@
     "id": "velabeat",
     "restype": "canopus",
     "name": "velabeat 触觉节拍器",
-    "description": "用马达打节拍的 Canopus 模块。内置 5 套节奏模板（脉冲 / 心跳 / 进行曲 / SOS / 风铃），BPM 40–220 可调，支持开关、换模板、调速；配置会被记住。需要先安装 Canopus 框架与 Canopus 模块管理器，安装后在管理器里启用并重启一次。<br/>适用范围：Xiaomi Smart Band 10（固件 3.1.28 / 3.1.33）。",
+    "description": "用马达打节拍的 Canopus 模块。内置 5 套节奏模板（脉冲 / 心跳 / 进行曲 / SOS / 风铃），BPM 40–220 可调；后台定时器息屏也能继续打拍；蓝牙节拍可把每一拍经 L2 通道发给手机侧并接受遥控指令；页面支持开关、换模板、调速、敲击对齐。配置会被记住。需要先安装 Canopus 框架与 Canopus 模块管理器，安装后在管理器里启用并重启一次。<br/>适用范围：Xiaomi Smart Band 10（固件 3.1.28 / 3.1.33）。",
     "preview": [
       "cover.png"
     ],
@@ -29,14 +29,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.1.0",
-      "versionCode": 1,
-      "file_name": "velabeat-0.1.0.canopus"
+      "version": "0.2.0",
+      "versionCode": 2,
+      "file_name": "velabeat-0.2.0.canopus"
     },
     "xmb10nfc": {
-      "version": "0.1.0",
-      "versionCode": 1,
-      "file_name": "velabeat-0.1.0.canopus"
+      "version": "0.2.0",
+      "versionCode": 2,
+      "file_name": "velabeat-0.2.0.canopus"
     }
   },
   "ext": {
